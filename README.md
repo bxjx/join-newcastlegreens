@@ -38,3 +38,10 @@ sends people to `https://www.newcastlegreens.org.au/volunteer?utm_source=flyer&u
 so NationBuilder credits the recruiter.
 
 The page itself loads no analytics. If the main site gets a GA4 / Tag Manager ID, add the same snippet to `<head>`.
+
+## NationBuilder version (www.newcastlegreens.org.au/join)
+
+`nationbuilder-template.html` is the same page with every image and font loading from GitHub Pages,
+ready to paste into a NationBuilder page's custom template (with "Ignore THEME layout template" ticked).
+After changing `index.html`, regenerate it (swap `assets/` for the full GitHub Pages URL) and paste it in again.
+Image-only changes don't need a re-paste: push them here and they appear on /join.
