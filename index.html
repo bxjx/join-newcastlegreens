@@ -25,7 +25,6 @@
   @font-face { font-family: "Roboto Condensed"; font-weight: 400; font-display: swap; src: url("assets/fonts/roboto-condensed-latin-400-normal.woff2") format("woff2"); }
   @font-face { font-family: "Roboto Condensed"; font-weight: 500; font-display: swap; src: url("assets/fonts/roboto-condensed-latin-500-normal.woff2") format("woff2"); }
   @font-face { font-family: "Roboto Condensed"; font-weight: 700; font-display: swap; src: url("assets/fonts/roboto-condensed-latin-700-normal.woff2") format("woff2"); }
-  @font-face { font-family: "Anton"; font-weight: 400; font-display: swap; src: url("assets/fonts/anton-latin-400-normal.woff2") format("woff2"); }
 
   :root {
     --green-primary: #00a651;
@@ -67,10 +66,8 @@
   /* 1. Hero */
   .hero { position: relative; background: var(--paper); overflow: hidden; }
   .hero-inner { position: relative; min-height: 739px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; padding: 170px var(--gutter) 90px; text-align: center; }
-  .logo { position: absolute; left: 48px; top: 53px; display: block; width: 287px; height: 92px; text-decoration: none; }
-  .logo span { position: absolute; left: 0; display: flex; align-items: center; transform: rotate(-3.75deg) skewX(-3.75deg); transform-origin: left center; white-space: nowrap; }
-  .logo .the { top: 2px; height: 32px; padding: 0 11.5px; background: #fff; color: var(--green-secondary); font: 700 23px/1 var(--cond); }
-  .logo .name { top: 26px; height: 55.4px; padding: 0 10.3px; background: var(--green-secondary); color: #fff; font: 400 36.76px/1 Anton, Impact, sans-serif; }
+  .logo { position: absolute; left: 48px; top: 53px; display: block; width: 286px; }
+  .logo img { width: 100%; height: auto; }
   .together { width: min(889px, 100%); height: auto; aspect-ratio: 889 / 224; }
   .hero h1 { margin: 34px 0 0; color: var(--green-secondary); font: 500 clamp(32px, 3.2vw, 48px)/1.26 var(--sans); }
   .hero .intro { max-width: 881px; margin: 24px 0 0; color: var(--green-deep); font: 500 clamp(18px, 1.6vw, 24px)/1.26 var(--sans); }
@@ -156,9 +153,8 @@
 
 <header class="hero">
   <div class="hero-inner">
-    <a class="logo" href="https://www.newcastlegreens.org.au/" aria-label="The Newcastle Greens home">
-      <span class="name" aria-hidden="true">NEWCASTLE GREENS</span>
-      <span class="the" aria-hidden="true">THE</span>
+    <a class="logo" href="https://www.newcastlegreens.org.au/">
+      <img src="assets/img/newcastle-greens-logo.svg" width="286" height="92" alt="The Newcastle Greens">
     </a>
     <img class="together" src="assets/img/together.webp" width="889" height="224" alt="Together" fetchpriority="high">
     <h1>Where purpose meets action.</h1>
