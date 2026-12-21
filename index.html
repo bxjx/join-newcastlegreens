@@ -16,7 +16,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#008c44">
 <link rel="icon" type="image/png" href="assets/img/favicon.png">
-<link rel="preload" as="image" href="assets/img/together.webp">
+<link rel="preload" as="image" href="assets/img/together-poster.webp">
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/roboto-condensed-latin-700-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/roboto-latin-500-normal.woff2" crossorigin>
 <style>
@@ -35,6 +35,7 @@
     --green-ink: #01320f;
     --orange: #cb7018;
     --paper: #f3f3ee;
+    --cream: #fcfbd7;
     --ochre: #b08155;
     --max: 1418px;
     --gutter: clamp(20px, 3.2vw, 48px);
@@ -64,11 +65,22 @@
   .lede { font: 500 clamp(20px, 2.2vw, 32px)/1.26 var(--sans); margin: 0; }
 
   /* 1. Hero */
-  .hero { position: relative; background: var(--paper); overflow: hidden; }
+  .hero { position: relative; background: var(--cream); overflow: hidden; }
   .hero-inner { position: relative; min-height: 739px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; padding: 170px var(--gutter) 90px; text-align: center; }
   .logo { position: absolute; left: 48px; top: 53px; display: block; width: 286px; }
   .logo img { width: 100%; height: auto; }
-  .together { width: min(889px, 100%); height: auto; aspect-ratio: 889 / 224; }
+  .together { position: relative; width: min(889px, 100%); aspect-ratio: 889 / 224; margin: 0;
+    -webkit-mask: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4ODkgMjI0Ij48cGF0aCBkPSJNMjcuNTcgMjIwLjA0VjQ1LjQ2SDJWMy45Nkg5Ni4xOVY0NS40Nkg3MC42MlYyMjAuMDRaTTE1OS41NSAyMjJRMTMzLjc0IDIyMiAxMjAuMSAyMDYuMzVRMTA2LjQ2IDE5MC42OSAxMDYuNDYgMTYxLjExVjU4LjQ3UTEwNi40NiAzMC43MyAxMTkuOTggMTYuMzZRMTMzLjUgMiAxNTkuNTUgMlExODUuNjEgMiAxOTkuMTIgMTYuMzZRMjEyLjY0IDMwLjczIDIxMi42NCA1OC40N1YxNjEuMTFRMjEyLjY0IDE5MC42OSAxOTkgMjA2LjM1UTE4NS4zNiAyMjIgMTU5LjU1IDIyMlpNMTU5LjkyIDE4Mi4yMlExNjkuNyAxODIuMjIgMTY5LjcgMTYzLjE5VjU3Ljc0UTE2OS43IDQxLjc4IDE2MC4xNiA0MS43OFExNDkuNCA0MS43OCAxNDkuNCA1OC4xVjE2My40NFExNDkuNCAxNzMuNTEgMTUxLjg0IDE3Ny44NlExNTQuMjkgMTgyLjIyIDE1OS45MiAxODIuMjJaTTI3NC40MSAyMjJRMjI4LjMgMjIyIDIyOC4zIDE1NS43MVY2Mi41MlEyMjguMyAyIDI4MS4xNCAyUTMwMi45MSAyIDMxNC41MyAxMC43OFEzMjYuMTUgMTkuNTYgMzMwLjU2IDM2LjM4UTMzNC45NiA1My4xOSAzMzQuOTYgNzcuMzhIMjkyLjg4VjU4LjIzUTI5Mi44OCA1MS4yMyAyOTAuOTkgNDYuNVEyODkuMDkgNDEuNzggMjgzLjEgNDEuNzhRMjc1LjYzIDQxLjc4IDI3My4yNSA0Ni44MVEyNzAuODYgNTEuODQgMjcwLjg2IDU3Ljg2VjE2Mi41OFEyNzAuODYgMTcxLjMgMjczLjEzIDE3Ni43NlEyNzUuMzkgMTgyLjIyIDI4MiAxODIuMjJRMjg4Ljg1IDE4Mi4yMiAyOTEuMTEgMTc2Ljc2UTI5My4zNyAxNzEuMyAyOTMuMzcgMTYyLjMzVjEzMS41MkgyODEuODdWOTQuMkgzMzQuNDdWMjIwLjA0SDMxNy4yMkwzMDkuODggMjAxLjg3UTI5OC42MyAyMjIgMjc0LjQxIDIyMlpNMzUxLjQ3IDIyMC4wNFYzLjk2SDQzNy41OVY0NS43MUgzOTUuMjdWODcuODFINDM1Ljg4VjEyOC40NUgzOTUuMjdWMTc3LjkzSDQ0MC40VjIyMC4wNFpNNDczLjA2IDIyMC4wNFY0NS40Nkg0NDcuNVYzLjk2SDU0MS42OFY0NS40Nkg1MTYuMTJWMjIwLjA0Wk01NTMuNjcgMjIwLjA0VjMuOTZINTk2LjQ5VjgxLjE5SDYxNi43OVYzLjk2SDY1OS42VjIyMC4wNEg2MTYuNzlWMTIyLjA3SDU5Ni40OVYyMjAuMDRaTTY3OC42OSAyMjAuMDRWMy45Nkg3NjQuOFY0NS43MUg3MjIuNDhWODcuODFINzYzLjA5VjEyOC40NUg3MjIuNDhWMTc3LjkzSDc2Ny42MVYyMjAuMDRaTTc4MS44IDIyMC4wNFYzLjk2SDg0Ny44NlE4NjQuMzcgMy45NiA4NzIuODEgMTEuNTFRODgxLjI1IDE5LjA2IDg4NC4xMyAzMi42M1E4ODcgNDYuMiA4ODcgNjQuNDlRODg3IDgyLjE3IDg4Mi41NCA5Mi43M1E4NzguMDcgMTAzLjI4IDg2NS43MiAxMDcuMzNRODc1Ljg3IDEwOS40MiA4NzkuOTcgMTE3LjQ2UTg4NC4wNiAxMjUuNSA4ODQuMDYgMTM4LjI3VjIyMC4wNEg4NDEuNjJWMTM1LjQ1UTg0MS42MiAxMjYgODM3Ljc3IDEyMy43MlE4MzMuOTEgMTIxLjQ1IDgyNS4zNSAxMjEuNDVWMjIwLjA0Wk04MjUuNTkgODQuMDFIODM1Ljk5UTg0NC45MiA4NC4wMSA4NDQuOTIgNjQuNDlRODQ0LjkyIDUxLjg0IDg0Mi45NiA0Ny45MlE4NDEuMDEgNDMuOTkgODM1LjYyIDQzLjk5SDgyNS41OVoiLz48L3N2Zz4=") center / 100% 100% no-repeat; mask: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4ODkgMjI0Ij48cGF0aCBkPSJNMjcuNTcgMjIwLjA0VjQ1LjQ2SDJWMy45Nkg5Ni4xOVY0NS40Nkg3MC42MlYyMjAuMDRaTTE1OS41NSAyMjJRMTMzLjc0IDIyMiAxMjAuMSAyMDYuMzVRMTA2LjQ2IDE5MC42OSAxMDYuNDYgMTYxLjExVjU4LjQ3UTEwNi40NiAzMC43MyAxMTkuOTggMTYuMzZRMTMzLjUgMiAxNTkuNTUgMlExODUuNjEgMiAxOTkuMTIgMTYuMzZRMjEyLjY0IDMwLjczIDIxMi42NCA1OC40N1YxNjEuMTFRMjEyLjY0IDE5MC42OSAxOTkgMjA2LjM1UTE4NS4zNiAyMjIgMTU5LjU1IDIyMlpNMTU5LjkyIDE4Mi4yMlExNjkuNyAxODIuMjIgMTY5LjcgMTYzLjE5VjU3Ljc0UTE2OS43IDQxLjc4IDE2MC4xNiA0MS43OFExNDkuNCA0MS43OCAxNDkuNCA1OC4xVjE2My40NFExNDkuNCAxNzMuNTEgMTUxLjg0IDE3Ny44NlExNTQuMjkgMTgyLjIyIDE1OS45MiAxODIuMjJaTTI3NC40MSAyMjJRMjI4LjMgMjIyIDIyOC4zIDE1NS43MVY2Mi41MlEyMjguMyAyIDI4MS4xNCAyUTMwMi45MSAyIDMxNC41MyAxMC43OFEzMjYuMTUgMTkuNTYgMzMwLjU2IDM2LjM4UTMzNC45NiA1My4xOSAzMzQuOTYgNzcuMzhIMjkyLjg4VjU4LjIzUTI5Mi44OCA1MS4yMyAyOTAuOTkgNDYuNVEyODkuMDkgNDEuNzggMjgzLjEgNDEuNzhRMjc1LjYzIDQxLjc4IDI3My4yNSA0Ni44MVEyNzAuODYgNTEuODQgMjcwLjg2IDU3Ljg2VjE2Mi41OFEyNzAuODYgMTcxLjMgMjczLjEzIDE3Ni43NlEyNzUuMzkgMTgyLjIyIDI4MiAxODIuMjJRMjg4Ljg1IDE4Mi4yMiAyOTEuMTEgMTc2Ljc2UTI5My4zNyAxNzEuMyAyOTMuMzcgMTYyLjMzVjEzMS41MkgyODEuODdWOTQuMkgzMzQuNDdWMjIwLjA0SDMxNy4yMkwzMDkuODggMjAxLjg3UTI5OC42MyAyMjIgMjc0LjQxIDIyMlpNMzUxLjQ3IDIyMC4wNFYzLjk2SDQzNy41OVY0NS43MUgzOTUuMjdWODcuODFINDM1Ljg4VjEyOC40NUgzOTUuMjdWMTc3LjkzSDQ0MC40VjIyMC4wNFpNNDczLjA2IDIyMC4wNFY0NS40Nkg0NDcuNVYzLjk2SDU0MS42OFY0NS40Nkg1MTYuMTJWMjIwLjA0Wk01NTMuNjcgMjIwLjA0VjMuOTZINTk2LjQ5VjgxLjE5SDYxNi43OVYzLjk2SDY1OS42VjIyMC4wNEg2MTYuNzlWMTIyLjA3SDU5Ni40OVYyMjAuMDRaTTY3OC42OSAyMjAuMDRWMy45Nkg3NjQuOFY0NS43MUg3MjIuNDhWODcuODFINzYzLjA5VjEyOC40NUg3MjIuNDhWMTc3LjkzSDc2Ny42MVYyMjAuMDRaTTc4MS44IDIyMC4wNFYzLjk2SDg0Ny44NlE4NjQuMzcgMy45NiA4NzIuODEgMTEuNTFRODgxLjI1IDE5LjA2IDg4NC4xMyAzMi42M1E4ODcgNDYuMiA4ODcgNjQuNDlRODg3IDgyLjE3IDg4Mi41NCA5Mi43M1E4NzguMDcgMTAzLjI4IDg2NS43MiAxMDcuMzNRODc1Ljg3IDEwOS40MiA4NzkuOTcgMTE3LjQ2UTg4NC4wNiAxMjUuNSA4ODQuMDYgMTM4LjI3VjIyMC4wNEg4NDEuNjJWMTM1LjQ1UTg0MS42MiAxMjYgODM3Ljc3IDEyMy43MlE4MzMuOTEgMTIxLjQ1IDgyNS4zNSAxMjEuNDVWMjIwLjA0Wk04MjUuNTkgODQuMDFIODM1Ljk5UTg0NC45MiA4NC4wMSA4NDQuOTIgNjQuNDlRODQ0LjkyIDUxLjg0IDg0Mi45NiA0Ny45MlE4NDEuMDEgNDMuOTkgODM1LjYyIDQzLjk5SDgyNS41OVoiLz48L3N2Zz4=") center / 100% 100% no-repeat; }
+  .together img, .together video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .vid-toggle { position: absolute; z-index: 2; width: 36px; height: 36px; border-radius: 50%; border: 0; padding: 0; cursor: pointer;
+    background: rgba(0, 82, 33, .75); color: #fff; display: grid; place-items: center; transform: translate(-50%, -50%); }
+  .vid-toggle:hover, .vid-toggle:focus-visible { background: var(--green-body); }
+  .vid-toggle:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+  .vid-toggle svg { width: 14px; height: 14px; fill: currentColor; }
+  .vid-toggle .play, .vid-toggle.paused .pause { display: none; }
+  .vid-toggle.paused .play { display: block; }
+  .together-wrap { position: relative; width: min(889px, 100%); }
+  .together-wrap .vid-toggle { right: -8px; bottom: -8px; transform: none; }
   .hero h1 { margin: 34px 0 0; color: var(--green-secondary); font: 500 clamp(32px, 3.2vw, 48px)/1.26 var(--sans); }
   .hero .intro { max-width: 881px; margin: 24px 0 0; color: var(--green-deep); font: 500 clamp(18px, 1.6vw, 24px)/1.26 var(--sans); }
   .hero .btn { margin-top: 24px; }
@@ -77,9 +89,11 @@
   /* 2. What we do */
   .what { background: var(--green-deep); color: #fff; padding: 56px 0; }
   .what .wrap { display: flex; flex-direction: column; gap: 24px; }
-  .what-grid { display: grid; grid-template-columns: 469px 1fr 1fr; gap: 32px; align-items: center; }
-  .what-grid img { width: 469px; height: 324px; object-fit: cover; border-radius: 8px; }
+  .what-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; align-items: start; }
+  .what-col { display: flex; flex-direction: column; gap: 16px; }
+  .what-col img { width: 100%; height: 324px; object-fit: cover; border-radius: 8px; }
   .what h3 { font: 700 32px/1.17 var(--cond); margin: 0 0 28px; }
+  .what .lists { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
   .what ul { margin: 0; padding-left: 36px; font: 400 24px/1.17 var(--cond); }
   .what .tagline { text-align: center; }
   .center { display: flex; justify-content: center; }
@@ -95,7 +109,10 @@
   .story figcaption { font: 500 24px/1.17 var(--cond); color: var(--green-ink); }
 
   /* 4. FAQ */
-  .faq { background: var(--paper); padding: 56px 0; }
+  .faq { background: var(--cream); padding: 56px 0; }
+  .faq .more { margin: 24px 0 0; text-align: center; color: var(--green-body); font: 500 clamp(22px, 2.2vw, 32px)/1.26 var(--sans); }
+  .faq .more a { color: inherit; text-underline-offset: 3px; }
+  .faq .more a:hover { color: var(--green-deep); }
   .faq h2 { color: var(--green-body); margin-bottom: 24px; }
   .faq-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; align-items: start; }
   .faq details { background: #fff; border: 2px solid var(--green-primary); border-radius: 8px; color: #000; }
@@ -112,7 +129,8 @@
 
   /* 5. Closing CTA */
   .closer { position: relative; min-height: 513px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 56px var(--gutter);
-    background: var(--green-deep) url("assets/img/banner-bg.webp") center / cover no-repeat; color: #fff; }
+    background: var(--green-deep) url("assets/img/journey-bg.webp") center / cover no-repeat; color: #fff; }
+  .donate { background-image: url("assets/img/banner-bg.webp"); }
   .closer h2 { font: 500 clamp(32px, 3.2vw, 48px)/1.26 var(--sans); max-width: 881px; text-shadow: 0 1px 12px rgba(0, 60, 25, .45); }
   .closer .btn { margin-top: 24px; }
 
@@ -125,27 +143,31 @@
 
   /* Responsive */
   @media (max-width: 1200px) {
-    .what-grid { grid-template-columns: 1fr 1fr; }
-    .what-grid img { grid-column: 1 / -1; width: 100%; height: auto; aspect-ratio: 469 / 324; max-height: 440px; }
+    .what .lists { grid-template-columns: 1fr; }
     .story-grid { grid-template-columns: 1fr; }
   }
   @media (max-width: 900px) {
     .hero-inner { min-height: 0; padding: 140px var(--gutter) 120px; }
     .logo { left: var(--gutter); top: 28px; transform: scale(.8); transform-origin: left top; }
     .triangle { width: 70px; height: 61px; right: 20px; bottom: 20px; }
+    .vid-toggle { width: 28px; height: 28px; }
+    .together-wrap .vid-toggle { right: -6px; bottom: -10px; }
     .faq-grid { grid-template-columns: 1fr; }
+    .what-grid { grid-template-columns: 1fr; gap: 48px; }
+    .what .lists { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .what-col img { height: auto; aspect-ratio: 693 / 324; }
     .faq summary, .what ul, .story blockquote, .story figcaption, .faq .answer { font-size: 20px; }
     .faq .answer { padding-right: 24px; }
     .what h3 { font-size: 28px; margin-bottom: 16px; }
   }
   @media (max-width: 640px) {
-    .what-grid { grid-template-columns: 1fr; }
+    .what .lists { grid-template-columns: 1fr; }
     .story { flex-direction: column; align-items: flex-start; gap: 20px; }
     .story img { width: 160px; height: 160px; }
     .closer { min-height: 420px; }
-    .btn { font-size: 22px; }
+    .btn { font-size: 22px; white-space: normal; text-align: center; }
   }
-  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } .together video:not(.playing) { display: none; } }
 </style>
 </head>
 <body>
@@ -156,7 +178,18 @@
     <a class="logo" href="https://www.newcastlegreens.org.au/">
       <img src="assets/img/newcastle-greens-logo.svg" width="286" height="92" alt="The Newcastle Greens">
     </a>
-    <img class="together" src="assets/img/together.webp" width="889" height="224" alt="Together" fetchpriority="high">
+    <div class="together-wrap">
+      <div class="together" role="img" aria-label="Together">
+        <img src="assets/img/together-poster.webp" width="889" height="224" alt="" fetchpriority="high">
+        <video class="js-together-video" autoplay muted loop playsinline preload="auto" poster="assets/img/together-poster.webp" aria-hidden="true">
+          <source src="assets/video/together.mp4" type="video/mp4">
+        </video>
+      </div>
+      <button class="vid-toggle js-video-toggle" type="button" aria-label="Pause background video" hidden>
+        <svg class="pause" viewBox="0 0 14 14" aria-hidden="true"><rect x="2" y="1" width="3.5" height="12" rx="1"/><rect x="8.5" y="1" width="3.5" height="12" rx="1"/></svg>
+        <svg class="play" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11a.7.7 0 0 0 1.05.6l9-5.5a.7.7 0 0 0 0-1.2l-9-5.5A.7.7 0 0 0 3 1.5z"/></svg>
+      </button>
+    </div>
     <h1>Where purpose meets action.</h1>
     <p class="intro">The Newcastle Greens are made up of dedicated local volunteers working towards a better world for all. Whatever your capacity, find your people and purpose here.</p>
     <a class="btn js-volunteer" href="https://www.newcastlegreens.org.au/volunteer">Volunteer with us</a>
@@ -170,34 +203,47 @@
       <h2 id="what-title">What we do</h2>
       <p class="lede">We're everyday locals working to win real change for our community.</p>
       <div class="what-grid">
-        <img src="assets/img/whatwedo.webp" width="469" height="324" loading="lazy" alt="Newcastle Greens volunteers at a beach clean-up, holding a Vote 1 The Greens sign">
-        <div>
-          <h3>Everyday organising</h3>
-          <ul>
-            <li>Cleanups</li>
-            <li>Bushwalks</li>
-            <li>Boardgames nights</li>
-            <li>Watch/Presentation parties</li>
-            <li>Guerilla gardening</li>
-            <li>Local government forums</li>
-            <li>Film screenings</li>
-            <li>Communications (content, website, etc.)</li>
-            <li>Research, data entry &amp; office admin</li>
-          </ul>
+        <div class="what-col">
+          <img src="assets/img/whatwedo-organising.webp" width="693" height="324" loading="lazy" alt="Newcastle Greens volunteers at a beach clean-up, holding a Vote 1 The Greens sign">
+          <div>
+            <h3>Everyday organising</h3>
+            <div class="lists">
+              <ul>
+                <li>Cleanups</li>
+                <li>Bushwalks</li>
+                <li>Boardgames nights</li>
+                <li>Watch/Presentation parties</li>
+                <li>Guerilla gardening</li>
+              </ul>
+              <ul>
+                <li>Local government forums</li>
+                <li>Film screenings</li>
+                <li>Communications (content, website, etc.)</li>
+                <li>Research, data entry &amp; office admin</li>
+              </ul>
+            </div>
+          </div>
         </div>
-        <div>
-          <h3>Election Campaigning</h3>
-          <ul>
-            <li>Doorknocks</li>
-            <li>Phonebanks</li>
-            <li>Letterboxing</li>
-            <li>Stalls</li>
-            <li>Handing out How to Vote cards</li>
-            <li>Events and logistics</li>
-            <li>Strategy, training and organising</li>
-            <li>Cooking and community care</li>
-            <li>Volunteer coordination</li>
-          </ul>
+        <div class="what-col">
+          <img src="assets/img/whatwedo-campaigning.webp" width="693" height="324" loading="lazy" alt="Newcastle Greens volunteers in a park with a Vote 1 Charlotte McCabe for Mayor sign">
+          <div>
+            <h3>Election Campaigning</h3>
+            <div class="lists">
+              <ul>
+                <li>Doorknocks</li>
+                <li>Phonebanks</li>
+                <li>Letterboxing</li>
+                <li>Stalls</li>
+                <li>Handing out How to Vote cards</li>
+              </ul>
+              <ul>
+                <li>Events and logistics</li>
+                <li>Strategy, training and organising</li>
+                <li>Cooking and community care</li>
+                <li>Volunteer coordination</li>
+              </ul>
+            </div>
+          </div>
         </div>
       </div>
       <p class="lede tagline">There is something for everyone, and room for your ideas too.</p>
@@ -211,35 +257,42 @@
       <p class="lede">Reflecting on the power of connection, learning and giving back to the world</p>
       <div class="story-grid">
         <figure class="story">
-          <img src="assets/img/priya.webp" width="240" height="240" loading="lazy" alt="Priya">
+          <img src="assets/img/ren.webp" width="240" height="240" loading="lazy" alt="Ren">
           <div>
-            <blockquote><p>I wanted to make a difference but didn't know where to start. Here I found friends, confidence, and a community that shows up for each other, every single time.</p></blockquote>
-            <figcaption>- Priya, studying environmental engineering</figcaption>
+            <blockquote><p>I became involved with The Newcastle Greens because I have always had a strong sense of justice. Naturally, The Greens party aligned most with my values. Fighting for human rights, a liveable planet and taxing billionaires along the way sounds pretty good to me!</p></blockquote>
+            <figcaption>- Ren, community organiser &amp; activist</figcaption>
           </div>
         </figure>
         <figure class="story">
-          <img src="assets/img/jayden.webp" width="240" height="240" loading="lazy" alt="Jayden">
+          <img src="assets/img/glen.webp" width="240" height="240" loading="lazy" alt="Glen">
           <div>
-            <blockquote><p>I joined not knowing anyone. Now I've picked up skills I never thought I'd have, and these people feel like family. Turns out, I really enjoy learning from my neighbours at the door through a good chat - mind opening stuff!</p></blockquote>
-            <figcaption>- Jayden, electrician</figcaption>
+            <blockquote><p>I volunteer to give back to my community that has given me so many opportunities. I believe we need to build the world we want to live in, and I love catching up with my neighbours and hearing their stories.</p></blockquote>
+            <figcaption>- Glen, electrical engineer</figcaption>
           </div>
         </figure>
         <figure class="story">
-          <img src="assets/img/robert.webp" width="240" height="240" loading="lazy" alt="Robert">
+          <img src="assets/img/greg.webp" width="240" height="240" loading="lazy" alt="Greg">
           <div>
-            <blockquote><p>I'd been bored out of my brain since retiring. Being part of something bigger than myself has given me a real sense of purpose. I've found my people, and it's a nice feeling of achievement when we work and organise together.</p></blockquote>
-            <figcaption>- Robert, retired teacher</figcaption>
+            <blockquote><p>When I retired I wanted to change things and I had the time to do it. The Greens had the ideas and energy I needed. My skills and experience were valued and I loved working with young activists who look to the future. Never a dull moment, and for the better. What more could you hope for?</p></blockquote>
+            <figcaption>- Greg, retired Local Government Environmental Officer</figcaption>
           </div>
         </figure>
         <figure class="story">
-          <img src="assets/img/margaret.webp" width="240" height="240" loading="lazy" alt="Margaret">
+          <img src="assets/img/annie.webp" width="240" height="240" loading="lazy" alt="Annie">
           <div>
-            <blockquote><p>There's a warmth with the Greens and I've been coming back for years now. Everyone is welcome, and everyone is valued.</p></blockquote>
-            <figcaption>- Margaret, activist</figcaption>
+            <blockquote><p>When the Greens formed in 1991, I was in. It was just what I was looking for in politics and community: a party whose principles guide its ideas and actions. Within the Newcastle Greens, I’ve found purpose. I know that what I do, however small, is part of working towards a fairer world.</p></blockquote>
+            <figcaption>- Annie, grandmother &amp; activist</figcaption>
           </div>
         </figure>
       </div>
       <div class="center"><a class="btn js-volunteer" href="https://www.newcastlegreens.org.au/volunteer">Count me in</a></div>
+    </div>
+  </section>
+
+  <section class="closer donate" aria-labelledby="donate-title">
+    <div>
+      <h2 id="donate-title">Short on time? Your support still counts.</h2>
+      <a class="btn js-volunteer" href="https://www.newcastlegreens.org.au/donate">Donate to the Newcastle Greens</a>
     </div>
   </section>
 
@@ -287,12 +340,13 @@
           <div class="answer"><p>No. Join in as much or as little as suits your life. Some members come to every meeting, some just vote at the AGM and chip in occasionally. Both are welcome.</p></div>
         </details>
       </div>
+      <p class="more">Have a different question? <a class="js-volunteer" href="https://www.newcastlegreens.org.au/contact">Contact us!</a></p>
     </div>
   </section>
 
   <section class="closer" aria-labelledby="closer-title">
     <div>
-      <h2 id="closer-title">Begin your journey. Make your impact.</h2>
+      <h2 id="closer-title">Your volunteer journey starts here.</h2>
       <a class="btn js-volunteer" href="https://www.newcastlegreens.org.au/volunteer">Volunteer with us</a>
     </div>
   </section>
@@ -322,6 +376,25 @@
       var url = new URL(a.href);
       pass.forEach(function (p) { if (!url.searchParams.has(p[0])) url.searchParams.set(p[0], p[1]); });
       a.href = url.toString();
+    });
+  })();
+
+  /* Background video behind TOGETHER: pause button, and a still image for reduced motion. */
+  (function () {
+    var v = document.querySelector(".js-together-video");
+    var b = document.querySelector(".js-video-toggle");
+    if (!v || !b) return;
+    var rm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    function set(paused) {
+      b.classList.toggle("paused", paused);
+      b.setAttribute("aria-label", paused ? "Play background video" : "Pause background video");
+    }
+    if (rm) { v.pause(); v.removeAttribute("autoplay"); set(true); }
+    else { set(false); }
+    b.hidden = false;
+    b.addEventListener("click", function () {
+      if (v.paused) { v.classList.add("playing"); var p = v.play(); if (p && p.catch) p.catch(function () {}); set(false); }
+      else { v.pause(); set(true); }
     });
   })();
 </script>

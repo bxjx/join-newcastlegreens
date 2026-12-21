@@ -5,6 +5,7 @@ Standalone volunteer landing page for the Newcastle Greens. Plain HTML/CSS, no b
 ```
 index.html            page, styles and the tag pass-through script
 assets/img/           images (exported from the Figma design)
+assets/video/         looping hero video behind TOGETHER (stabilised, muted)
 assets/fonts/         self-hosted Roboto, Roboto Condensed, Anton (SIL OFL / Apache 2.0)
 ```
 
@@ -43,5 +44,5 @@ The page itself loads no analytics. If the main site gets a GA4 / Tag Manager ID
 
 `nationbuilder-template.html` is the same page with every image and font loading from GitHub Pages,
 ready to paste into a NationBuilder page's custom template (with "Ignore THEME layout template" ticked).
-After changing `index.html`, regenerate it (swap `assets/` for the full GitHub Pages URL) and paste it in again.
+After changing `index.html`, run `python3 make-nationbuilder-template.py` and paste the result in again.
 Image-only changes don't need a re-paste: push them here and they appear on /join.
