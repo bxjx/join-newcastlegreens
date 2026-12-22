@@ -3,7 +3,8 @@
 Standalone volunteer landing page for the Newcastle Greens. Plain HTML/CSS, no build step.
 
 ```
-index.html            page, styles and the tag pass-through script
+index.html            page and the tag pass-through script
+assets/css/site.css   all styles (NationBuilder rewrites url(...) inside templates, so they live here)
 assets/img/           images (exported from the Figma design)
 assets/video/         looping hero video behind TOGETHER (stabilised, muted)
 assets/fonts/         self-hosted Roboto, Roboto Condensed, Anton (SIL OFL / Apache 2.0)

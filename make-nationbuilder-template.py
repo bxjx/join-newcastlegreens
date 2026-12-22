@@ -18,6 +18,7 @@ s = s.replace("<!DOCTYPE html>", "<!DOCTYPE html>\n<!-- NationBuilder custom tem
               "github.com/bxjx/join-newcastlegreens by make-nationbuilder-template.py. Assets load from GitHub Pages. -->", 1)
 for bad in ("{{", "{%"):
     assert bad not in s, "Liquid tag found: NationBuilder would try to run it"
+assert "url(" not in s, "url(...) in the page: NationBuilder rewrites these. Put it in assets/css/site.css instead"
 assert '"assets/' not in s and "url(\"assets/" not in s, "a relative asset path is left"
 open("nationbuilder-template.html", "w", encoding="utf-8").write(s)
 print("Wrote nationbuilder-template.html")
