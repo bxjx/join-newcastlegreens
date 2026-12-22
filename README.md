@@ -1,4 +1,4 @@
-# join.newcastlegreens.org.au
+# Newcastle Greens volunteer landing page (/together)
 
 Standalone volunteer landing page for the Newcastle Greens. Plain HTML/CSS, no build step.
 
@@ -35,7 +35,7 @@ landing page URL onto those links (other query parameters are ignored):
 `utm_source, utm_medium, utm_campaign, utm_term, utm_content, utm_id, utm_source_platform,
 recruiter_id, gclid, gbraid, wbraid, fbclid, msclkid`
 
-Example: `https://join.newcastlegreens.org.au/?utm_source=flyer&utm_medium=print&recruiter_id=123`
+Example: `https://www.newcastlegreens.org.au/together?utm_source=flyer&utm_medium=print&recruiter_id=123`
 sends people to `https://www.newcastlegreens.org.au/volunteer?utm_source=flyer&utm_medium=print&recruiter_id=123`,
 so NationBuilder credits the recruiter.
 
