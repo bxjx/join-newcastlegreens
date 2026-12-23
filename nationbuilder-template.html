@@ -4,6 +4,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+  /* Google Analytics 4: same property as the main site (G-S699ECXZF4).
+     Only runs on newcastlegreens.org.au, so visits to the GitHub preview aren't counted. */
+  (function () {
+    if (!/(^|\.)newcastlegreens\.org\.au$/.test(location.hostname)) return;
+    var id = "G-S699ECXZF4";
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag("js", new Date());
+    window.gtag("config", id);
+    var s = document.createElement("script");
+    s.async = true;
+    s.src = "https://www.googletagmanager.com/gtag/js?id=" + id;
+    document.head.appendChild(s);
+  })();
+</script>
 <title>Volunteer with the Newcastle Greens</title>
 <meta name="description" content="The Newcastle Greens are local volunteers working towards a better world for all. Whatever your capacity, find your people and purpose here.">
 <link rel="canonical" href="https://www.newcastlegreens.org.au/together">
